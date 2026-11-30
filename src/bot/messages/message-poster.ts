@@ -20,6 +20,8 @@ export async function postToTeam(team: Team, client: App['client']): Promise<boo
             ...createRootPostBlocks(team.name, new Date()),
             createCountMetricsContext(0, team.revealHour, team.revealDay),
         ],
+        unfurl_links: false,
+        unfurl_media: false,
     })
 
     if (!message.ok || message.ts == null) {
@@ -44,6 +46,8 @@ export async function remindTeam(team: Team, client: App['client']): Promise<boo
         thread_ts: asked.messageTs,
         text: `:mega: Nå er det kun en time til helsesjekken stenges! :mega:\n\nDet er foreløpig ${asked.answers.length} som har svart.`,
         reply_broadcast: true,
+        unfurl_links: false,
+        unfurl_media: false,
     })
 
     if (!message.ok || message.ts == null) {
@@ -94,6 +98,8 @@ export async function revealTeam(team: Team, client: App['client']): Promise<boo
             thread_ts: asked.messageTs,
             text: `Det er kun ${asked.answers.length} svar på helsesjekken. Det kreves minimum 3 svar for at resultatene skal deles.`,
             reply_broadcast: true,
+            unfurl_links: false,
+            unfurl_media: false,
         })
         await client.chat.update({
             channel: team.id,
@@ -124,6 +130,8 @@ export async function revealTeam(team: Team, client: App['client']): Promise<boo
         text: `Svar på ukentlig helsesjekk for ${team.name}`,
         blocks: createScoreBlocks(team, asked, scoredAsk, previousScoredAsk),
         reply_broadcast: true,
+        unfurl_links: false,
+        unfurl_media: false,
     })
     await markAskedRevealed(asked.id)
 
