@@ -6,7 +6,9 @@ import React, { ReactElement, Suspense } from 'react'
 import { BackLink } from '../../components/core/BackLink'
 import { GlobalAskedCountGraph } from '../../components/graphs/GlobalAskedCountGraph'
 import { GlobalScoreGraph } from '../../components/graphs/GlobalScoreGraph'
+import { TeamScheduleStats } from '../../components/graphs/TeamScheduleStats'
 import { getGlobalAskedCountTimeline, getGlobalScoreTimeline } from '../../db/score'
+import { getActiveTeams } from '../../db/team'
 
 export const metadata: Metadata = {
     title: 'Helsesjekk | Helse i Nav',
@@ -41,6 +43,9 @@ function Page(): ReactElement {
                 }
             >
                 <AskedCountGraph />
+            </Suspense>
+            <Suspense fallback={<Skeleton className="mt-8" height={400} width="100%" variant="rounded" />}>
+                <ScheduleStats />
             </Suspense>
         </div>
     )
@@ -78,6 +83,14 @@ async function AskedCountGraph(): Promise<ReactElement> {
             </div>
         </div>
     )
+}
+
+async function ScheduleStats(): Promise<ReactElement> {
+    noStore()
+
+    const teams = await getActiveTeams()
+
+    return <TeamScheduleStats teams={teams} />
 }
 
 export default Page

@@ -240,3 +240,53 @@ export function createQuestionChart({
         },
     })
 }
+
+export type CountRow = {
+    label: string
+    count: number
+}
+
+export function createCountBarChart(
+    data: CountRow[],
+    seriesLabel: string,
+): StaticChartDefinition<CountRow, string, number, 'dom'> {
+    return defineChart({
+        marks: [
+            barY(data, {
+                id: 'count',
+                x: 'label',
+                y: 'count',
+                color: () => seriesLabel,
+            }),
+        ],
+        scales: {
+            x: {
+                scale: () => scaleBand<string>().padding(0.25),
+            },
+            y: {
+                scale: scaleLinear().domain([0, Math.max(1, ...data.map((row) => row.count))]),
+                nice: true,
+                grid: true,
+                axis: {
+                    label: 'Antall team',
+                    ticks: { format: (value: number) => (Number.isInteger(value) ? String(value) : '') },
+                },
+            },
+        },
+        color: {
+            domain: [seriesLabel],
+            range: ['#0067c5'],
+        },
+        focus: 'group-x',
+        tooltip: {
+            use: tooltip,
+            content: (points) => {
+                const row = points[0]?.datum
+                return {
+                    title: row?.label,
+                    rows: row ? [{ label: seriesLabel, value: String(row.count), color: '#0067c5' }] : [],
+                }
+            },
+        },
+    })
+}
