@@ -3195,17 +3195,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"drizzle-kit@npm:1.0.0-rc.5":
-  version: 1.0.0-rc.5
-  resolution: "drizzle-kit@npm:1.0.0-rc.5"
+"drizzle-kit@npm:1.0.0-rc.6":
+  version: 1.0.0-rc.6
+  resolution: "drizzle-kit@npm:1.0.0-rc.6"
   peerDependencies:
     drizzle-orm: ">=1.0.0-rc.5"
+    oxc-parser: ^0.157.0
   peerDependenciesMeta:
     drizzle-orm:
       optional: true
+    oxc-parser:
+      optional: true
   bin:
-    drizzle-kit: bin.cjs
-  checksum: 10c0/cc7187d7f1def963a6f0515c2e42137cf6030779b0149a20c9b24981aa100632d96ed902ea2731039e403ff1655b9f30485f5d4cc8a1be23b523d7e79f50bb2c
+    drizzle-kit: bin.js
+  checksum: 10c0/c87ccf092d98ce5da62b2c287477899dfc8a602b186f0a8d5e29a1df5afdf99ad9a29c1209d2f4e80efb3e13240586643f8878ac5386bfa2175eb3cd1acb2145
   languageName: node
   linkType: hard
 
@@ -3991,7 +3994,7 @@ __metadata:
     clsx: "npm:^2.1.1"
     date-fns: "npm:^4.4.0"
     dotenv: "npm:^18.0.10"
-    drizzle-kit: "npm:1.0.0-rc.5"
+    drizzle-kit: "npm:1.0.0-rc.6"
     drizzle-orm: "npm:1.0.0-rc.5"
     husky: "npm:^9.1.7"
     lint-staged: "npm:^17.6.3"
