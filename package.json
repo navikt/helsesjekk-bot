@@ -65,7 +65,7 @@
         "@types/react": "19.3.3",
         "@types/react-is": "^19.3.0",
         "@vercel/nft": "^1.11.18",
-        "drizzle-kit": "1.0.0-rc.5",
+        "drizzle-kit": "1.0.0-rc.6",
         "husky": "^9.1.7",
         "lint-staged": "^17.6.3",
         "oxfmt": "^0.81.0",
