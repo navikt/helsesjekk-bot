@@ -31,7 +31,7 @@
         "@navikt/oasis": "^4.2.3",
         "@slack/bolt": "^4.7.3",
         "@slack/logger": "^4.0.1",
-        "@slack/types": "^2.22.0",
+        "@slack/types": "^3.3.1",
         "@tanstack/charts": "^1.5.0",
         "clsx": "^2.1.1",
         "date-fns": "^4.4.0",
