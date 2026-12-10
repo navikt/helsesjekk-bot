@@ -41,7 +41,10 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
-      - uses: navikt/tsm-workflows/actions/next/build@main
+      - uses: navikt/tsm-workflows/actions/yarn@main
+        with:
+          READER_TOKEN: ${{ secrets.READER_TOKEN }}
+      - uses: navikt/tsm-workflows/actions/next@main
         id: next-build
         with:
           app: helsesjekk-bot
@@ -58,7 +61,10 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
-      - uses: navikt/tsm-workflows/actions/next/build@main
+      - uses: navikt/tsm-workflows/actions/yarn@main
+        with:
+          READER_TOKEN: ${{ secrets.READER_TOKEN }}
+      - uses: navikt/tsm-workflows/actions/next@main
         id: next-build
         with:
           app: helsesjekk-bot
