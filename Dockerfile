@@ -1,4 +1,4 @@
-FROM gcr.io/distroless/nodejs26-debian13@sha256:31957e650e34d7657017e6ef29b22df1a29f3db7142a81cd4675df015eb2ffd3
+FROM gcr.io/distroless/nodejs26-debian13@sha256:351a33934f885827006929ac6195ad0b6dacd860f039285affa9ff7f23daa578
 
 WORKDIR /app
 
