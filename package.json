@@ -58,7 +58,7 @@
         "@navikt/tsm-oxlint": "^0.0.7",
         "@navikt/tsm-prettier": "^2.0.1",
         "@tailwindcss/postcss": "^4.3.5",
-        "@testcontainers/postgresql": "^12.2.2",
+        "@testcontainers/postgresql": "^12.2.4",
         "@types/node": "^24.19.4",
         "@types/node-cron": "^3.0.11",
         "@types/pg": "^8.23.1",
