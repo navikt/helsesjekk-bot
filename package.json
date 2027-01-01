@@ -67,7 +67,7 @@
         "@vercel/nft": "^1.11.18",
         "drizzle-kit": "1.0.0-rc.5",
         "husky": "^9.1.7",
-        "lint-staged": "^17.7.0",
+        "lint-staged": "^17.7.1",
         "oxfmt": "^0.82.0",
         "oxlint": "^1.97.0",
         "oxlint-tsgolint": "^7.0.2009",
