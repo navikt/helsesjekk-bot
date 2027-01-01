@@ -4120,7 +4120,7 @@ __metadata:
     next: "npm:^16.5.1"
     next-logger: "npm:^5.0.2"
     nextleton: "npm:^0.6.1"
-    node-cron: "npm:^4.6.0"
+    node-cron: "npm:^4.7.0"
     nuqs: "npm:^2.10.3"
     oxfmt: "npm:^0.82.0"
     oxlint: "npm:^1.97.0"
@@ -4847,10 +4847,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-cron@npm:^4.6.0":
-  version: 4.6.0
-  resolution: "node-cron@npm:4.6.0"
-  checksum: 10c0/6523219aedd60441b43acb65670d98751a875185d88666d32ee62b044f15ffdd6a5d5422f0a060a324df918990f218fe9e400bf1db54d308a72642e396a1fbd2
+"node-cron@npm:^4.7.0":
+  version: 4.7.0
+  resolution: "node-cron@npm:4.7.0"
+  checksum: 10c0/7f76d75105f1b69da23b6de041a1b638a76b5d9094702a830dcb469f6e21413d3436af8fa070cd54db66081cc27d742a556bec4ed1e648ce69c8634dfc08cadf
   languageName: node
   linkType: hard
 
