@@ -1805,9 +1805,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/charts@npm:^1.5.0":
-  version: 1.5.0
-  resolution: "@tanstack/charts@npm:1.5.0"
+"@tanstack/charts@npm:^1.6.1":
+  version: 1.6.1
+  resolution: "@tanstack/charts@npm:1.6.1"
   dependencies:
     "@types/d3-force": "npm:^3.0.10"
     "@types/d3-geo": "npm:^3.1.0"
@@ -1869,7 +1869,7 @@ __metadata:
       optional: true
     vue:
       optional: true
-  checksum: 10c0/6fefe203f712838cdec505e25a62bad06e31e35466736e940c2a3efa37bb33e4350badbf6870baa09e7093084ac5b4e9acbb00447257081a984c06ca35b8a30e
+  checksum: 10c0/466da59c184e69f6790831ba24d8a637fedd0c490914e9b271d25e764b703169a47076010da5071ba60e7b08d460b1ac13f71382bec16deb0a7f87ec4bd81382
   languageName: node
   linkType: hard
 
@@ -4102,7 +4102,7 @@ __metadata:
     "@slack/logger": "npm:^4.0.1"
     "@slack/types": "npm:^2.22.0"
     "@tailwindcss/postcss": "npm:^4.3.5"
-    "@tanstack/charts": "npm:^1.5.0"
+    "@tanstack/charts": "npm:^1.6.1"
     "@testcontainers/postgresql": "npm:^12.2.2"
     "@types/node": "npm:^24.19.4"
     "@types/node-cron": "npm:^3.0.11"
