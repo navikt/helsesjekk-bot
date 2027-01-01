@@ -1600,10 +1600,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@slack/types@npm:^2.21.0, @slack/types@npm:^2.21.1, @slack/types@npm:^2.22.0":
+"@slack/types@npm:^2.21.0, @slack/types@npm:^2.21.1":
   version: 2.22.0
   resolution: "@slack/types@npm:2.22.0"
   checksum: 10c0/0630feebb790957b227821ce4c474c174d9a4473481b9f04bfa589b2dc4f52a615b9f80664222c8a44090590fd1e1aaf5427986eb2c3a98dc75a5fabce3e2d53
+  languageName: node
+  linkType: hard
+
+"@slack/types@npm:^3.6.0":
+  version: 3.6.0
+  resolution: "@slack/types@npm:3.6.0"
+  checksum: 10c0/214472b384d405696371e9f6d35c66e5d561b5ebee2303d2c270b63cf359abadb1fb508dba93c9477d21c34414c59a42438cdcc18a83520ecdd2f49c85772e18
   languageName: node
   linkType: hard
 
@@ -4100,7 +4107,7 @@ __metadata:
     "@navikt/tsm-prettier": "npm:^2.0.1"
     "@slack/bolt": "npm:^4.7.3"
     "@slack/logger": "npm:^4.0.1"
-    "@slack/types": "npm:^2.22.0"
+    "@slack/types": "npm:^3.6.0"
     "@tailwindcss/postcss": "npm:^4.3.5"
     "@tanstack/charts": "npm:^1.5.0"
     "@testcontainers/postgresql": "npm:^12.2.2"
